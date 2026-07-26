@@ -1,8 +1,8 @@
 """
-The Great Indian Corporate Weekend Protest
+The Great Indian Student Protest
 Certificate of Protest Participation
 
-100% satire. No real protest, party, or person is depicted.
+100% satire. No real party or person is depicted.
 """
 
 import io
