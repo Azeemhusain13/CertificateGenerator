@@ -508,9 +508,9 @@ Sometimes the best way to appreciate work-life balance is with a little satire.
 📜 Certificate ID: {st.session_state["cert_id"]}
 
 Generate yours:
-https://YOUR_STREAMLIT_APP_URL.streamlit.app
+https://cjpcert.streamlit.app/
 
-#CorporateLife #LinkedIn #Satire #WeekendWarrior #WorkLifeBalance
+#CorporateLife #LinkedIn #Satire #WeekendWarrior #WorkLifeBalance #CJP #StudentProtest
 """
 
         st.subheader("📢 Share on LinkedIn")
