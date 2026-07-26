@@ -414,7 +414,7 @@ def run_app():
             <div style='letter-spacing:0.2em; font-size:12px; color:#7c1f34; font-weight:bold;'>
                 MINISTRY OF CORPORATE WELL-BEING · DEPARTMENT OF WEEKEND
             </div>
-            <h1 style='margin:8px 0 4px;'>The Great Indian Corporate Weekend Protest</h1>
+            <h1 style='margin:8px 0 4px;'>The Great Indian Student Protest</h1>
             <p style='font-style:italic; color:#5a5142;'>
                 Generate your unofficial protest participation certificate and proudly showcase your weekend activism because if you attended, you deserve recognition (and maybe a promotion).
             </p>
