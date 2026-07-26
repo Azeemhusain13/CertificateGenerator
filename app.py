@@ -406,7 +406,7 @@ def generate_certificate(name, city, rank, cert_id, protest_date, issued_now):
 # ------------------------------------------------------------------
 
 def run_app():
-    st.set_page_config(page_title="The Great Indian Corporate Weekend Protest", page_icon="🫖", layout="centered")
+    st.set_page_config(page_title="The Great Indian Student Protest", page_icon="🫖", layout="centered")
 
     st.markdown(
         """
